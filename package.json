@@ -3,7 +3,7 @@
     "version": "1.5.0",
     "description": "Ethereum multisig contract",
     "homepage": "https://github.com/safe-global/safe-smart-account/",
-    "license": "LGPL-3.0",
+    "license": "LGPL-3.0-only",
     "main": "dist/src/index.js",
     "typings": "dist/src/index.d.ts",
     "files": [
@@ -26,6 +26,7 @@
         "benchmark": "hardhat test benchmark/*.ts",
         "deploy-custom": "rm -rf deployments/custom && npm run deploy-all custom",
         "deploy-all": "hardhat deploy-contracts --network",
+        "verify-all": "npx hardhat verify-all --network",
         "deploy": "hardhat deploy --network",
         "lint": "npm run lint:sol && npm run lint:ts",
         "lint:fix": "npm run lint:sol:fix && npm run lint:ts:fix",

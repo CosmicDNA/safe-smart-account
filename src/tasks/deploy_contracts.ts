@@ -4,7 +4,8 @@ task("deploy-contracts", "Deploys and verifies Safe Smart Account contracts").se
     await hre.run("deploy");
     await hre.run("local-verify");
     await hre.run("sourcify");
-    await hre.run("etherscan-verify", { forceLicense: true, license: "LGPL-3.0" });
+    // await hre.run("etherscan-verify", { forceLicense: true, license: "LGPL-3.0" });
+    await hre.run("verify-all");
 });
 
 export {};

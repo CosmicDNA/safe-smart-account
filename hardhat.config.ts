@@ -10,6 +10,7 @@ import { getSingletonFactoryInfo } from "@safe-global/safe-singleton-factory";
 import "./src/tasks/local_verify";
 import "./src/tasks/deploy_contracts";
 import "./src/tasks/show_codesize";
+import "./src/tasks/verify_all";
 
 const argv = yargs(hideBin(process.argv))
     .option("network", {
@@ -21,18 +22,8 @@ const argv = yargs(hideBin(process.argv))
     .parseSync();
 
 dotenv.config({ quiet: true });
-const {
-    NODE_URL,
-    INFURA_KEY,
-    CRYPTOAPIS_API_KEY,
-    MNEMONIC,
-    ETHERSCAN_API_KEY,
-    PK,
-    SOLIDITY_VERSION,
-    SOLIDITY_SETTINGS,
-    HARDHAT_CHAIN_ID,
-    HARDHAT_ENABLE_GAS_REPORTER,
-} = process.env;
+const { NODE_URL, INFURA_KEY, MNEMONIC, PK, SOLIDITY_VERSION, SOLIDITY_SETTINGS, HARDHAT_CHAIN_ID, HARDHAT_ENABLE_GAS_REPORTER } =
+    process.env;
 
 if (["mainnet", "sepolia"].includes(argv.network) && INFURA_KEY === undefined) {
     throw new Error(`Could not find Infura key in env, unable to connect to network ${argv.network}`);
@@ -92,12 +83,15 @@ const userConfig: HardhatUserConfig = {
         },
         etc_mordor: {
             ...sharedNetworkConfig,
-            url: "https://rest.cryptoapis.io/v2/blockchain/node/ethereum-classic/mordor", // This is a placeholder URL
-            httpHeaders: {
-                "x-api-key": CRYPTOAPIS_API_KEY || "", // Provide a default empty string if not set
-                // Other headers can be added here if needed
-                // "Content-Type": "application/json",
-            }
+            url: "https://rpc.mordor.etccooperative.org",
+        },
+        "etc-mordor": {
+            ...sharedNetworkConfig,
+            url: "https://rpc.mordor.etccooperative.org",
+        },
+        "ethereum-classic": {
+            ...sharedNetworkConfig,
+            url: "https://etc.etcdesktop.com",
         },
         mainnet: {
             ...sharedNetworkConfig,
@@ -132,7 +126,28 @@ const userConfig: HardhatUserConfig = {
         timeout: 2000000,
     },
     etherscan: {
-        apiKey: ETHERSCAN_API_KEY,
+        apiKey: {
+            "etc-mordor": "empty",
+            "ethereum-classic": "empty",
+        },
+        customChains: [
+            {
+                network: "etc-mordor",
+                chainId: 63,
+                urls: {
+                    apiURL: "https://etc-mordor.blockscout.com/api",
+                    browserURL: "https://etc-mordor.blockscout.com",
+                },
+            },
+            {
+                network: "ethereum-classic",
+                chainId: 61,
+                urls: {
+                    apiURL: "https://etc.blockscout.com/api",
+                    browserURL: "https://etc.blockscout.com",
+                },
+            },
+        ],
     },
     gasReporter: {
         enabled: HARDHAT_ENABLE_GAS_REPORTER === "1",
