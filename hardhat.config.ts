@@ -81,10 +81,6 @@ const userConfig: HardhatUserConfig = {
             gas: 100000000,
             chainId: Number(HARDHAT_CHAIN_ID ?? 31337),
         },
-        etc_mordor: {
-            ...sharedNetworkConfig,
-            url: "https://rpc.mordor.etccooperative.org",
-        },
         "etc-mordor": {
             ...sharedNetworkConfig,
             url: "https://rpc.mordor.etccooperative.org",
