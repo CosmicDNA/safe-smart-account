@@ -24,6 +24,7 @@ dotenv.config({ quiet: true });
 const {
     NODE_URL,
     INFURA_KEY,
+    CRYPTOAPIS_API_KEY,
     MNEMONIC,
     ETHERSCAN_API_KEY,
     PK,
@@ -88,6 +89,15 @@ const userConfig: HardhatUserConfig = {
             blockGasLimit: 100000000,
             gas: 100000000,
             chainId: Number(HARDHAT_CHAIN_ID ?? 31337),
+        },
+        etc_mordor: {
+            ...sharedNetworkConfig,
+            url: "https://rest.cryptoapis.io/v2/blockchain/node/ethereum-classic/mordor", // This is a placeholder URL
+            httpHeaders: {
+                "x-api-key": CRYPTOAPIS_API_KEY || "", // Provide a default empty string if not set
+                // Other headers can be added here if needed
+                // "Content-Type": "application/json",
+            }
         },
         mainnet: {
             ...sharedNetworkConfig,
