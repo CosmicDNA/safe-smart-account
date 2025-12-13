@@ -43,7 +43,8 @@ if (PK) {
 const soliditySettings = SOLIDITY_SETTINGS ? JSON.parse(SOLIDITY_SETTINGS) : undefined;
 
 const deterministicDeployment = (network: string): DeterministicDeploymentInfo => {
-    const info = getSingletonFactoryInfo(parseInt(network));
+    const chainId = parseInt(network);
+    const info = getSingletonFactoryInfo(chainId);
     if (!info) {
         throw new Error(
             `Safe factory not found for network ${network}. You can request a new deployment at https://github.com/safe-global/safe-singleton-factory.`,
@@ -87,7 +88,7 @@ const userConfig: HardhatUserConfig = {
         },
         "ethereum-classic": {
             ...sharedNetworkConfig,
-            url: "https://etc.etcdesktop.com",
+            url: "wss://0xrpc.io/etc", // "https://etc.etcdesktop.com",
         },
         mainnet: {
             ...sharedNetworkConfig,
@@ -109,7 +110,6 @@ const userConfig: HardhatUserConfig = {
             ? {
                   custom: {
                       ...sharedNetworkConfig,
-                      url: NODE_URL,
                   },
               }
             : {}),
