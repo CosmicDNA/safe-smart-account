@@ -1,0 +1,97 @@
+
+> @safe-global/safe-smart-account@1.5.0 deploy-all
+> hardhat deploy-contracts --network etc-mordor
+
+Nothing to compile
+No need to generate any newer typings.
+reusing "SimulateTxAccessor" at 0x07EfA797c55B5DdE3698d876b277aBb6B893654C
+reusing "SafeProxyFactory" at 0x14F2982D601c9458F93bd70B218933A6f8165e7b
+reusing "TokenCallbackHandler" at 0x54e86d004d71a8D2112ec75FaCE57D730b0433F3
+reusing "CompatibilityFallbackHandler" at 0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4
+reusing "ExtensibleFallbackHandler" at 0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3
+reusing "CreateCall" at 0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4
+reusing "MultiSend" at 0x218543288004CD07832472D464648173c77D7eB7
+reusing "MultiSendCallOnly" at 0xA83c336B20401Af773B6219BA5027174338D1836
+reusing "SignMessageLib" at 0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa
+reusing "SafeToL2Setup" at 0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a
+reusing "Safe" at 0xFf51A5898e281Db6DfC7855790607438dF2ca44b
+reusing "SafeL2" at 0xEdd160fEBBD92E350D4D398fb636302fccd67C7e
+reusing "SafeMigration" at 0x6439e7ABD8Bb915A5263094784C5CF561c4172AC
+Verification status for CompatibilityFallbackHandler: SUCCESS
+Verification status for CreateCall: SUCCESS
+Verification status for ExtensibleFallbackHandler: SUCCESS
+Verification status for MultiSend: SUCCESS
+Verification status for MultiSendCallOnly: SUCCESS
+Verification status for Safe: SUCCESS
+Verification status for SafeL2: SUCCESS
+Verification status for SafeMigration: SUCCESS
+Verification status for SafeProxyFactory: SUCCESS
+Verification status for SafeToL2Setup: SUCCESS
+Verification status for SignMessageLib: SUCCESS
+Verification status for SimulateTxAccessor: SUCCESS
+Verification status for TokenCallbackHandler: SUCCESS
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying CompatibilityFallbackHandler (0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying CreateCall (0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying ExtensibleFallbackHandler (0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying MultiSend (0x218543288004CD07832472D464648173c77D7eB7 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying MultiSendCallOnly (0xA83c336B20401Af773B6219BA5027174338D1836 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying Safe (0xFf51A5898e281Db6DfC7855790607438dF2ca44b on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SafeL2 (0xEdd160fEBBD92E350D4D398fb636302fccd67C7e on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SafeMigration (0x6439e7ABD8Bb915A5263094784C5CF561c4172AC on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SafeProxyFactory (0x14F2982D601c9458F93bd70B218933A6f8165e7b on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SafeToL2Setup (0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SignMessageLib (0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying SimulateTxAccessor (0x07EfA797c55B5DdE3698d876b277aBb6B893654C on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+{"error":"Invalid chainIds: 63","message":"Invalid chainIds: 63"}
+verifying TokenCallbackHandler (0x54e86d004d71a8D2112ec75FaCE57D730b0433F3 on chain 63) ...
+{"error":"Chain 63 not supported for verification!","message":"Chain 63 not supported for verification!"}
+verifying CompatibilityFallbackHandler (0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4) ...
+contract CompatibilityFallbackHandler failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying CreateCall (0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4) ...
+contract CreateCall failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying ExtensibleFallbackHandler (0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3) ...
+contract ExtensibleFallbackHandler failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying MultiSend (0x218543288004CD07832472D464648173c77D7eB7) ...
+contract MultiSend failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying MultiSendCallOnly (0xA83c336B20401Af773B6219BA5027174338D1836) ...
+contract MultiSendCallOnly failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying Safe (0xFf51A5898e281Db6DfC7855790607438dF2ca44b) ...
+contract Safe failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SafeL2 (0xEdd160fEBBD92E350D4D398fb636302fccd67C7e) ...
+contract SafeL2 failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SafeMigration (0x6439e7ABD8Bb915A5263094784C5CF561c4172AC) ...
+contract SafeMigration failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SafeProxyFactory (0x14F2982D601c9458F93bd70B218933A6f8165e7b) ...
+contract SafeProxyFactory failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SafeToL2Setup (0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a) ...
+contract SafeToL2Setup failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SignMessageLib (0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa) ...
+contract SignMessageLib failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying SimulateTxAccessor (0x07EfA797c55B5DdE3698d876b277aBb6B893654C) ...
+contract SimulateTxAccessor failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]
+verifying TokenCallbackHandler (0x54e86d004d71a8D2112ec75FaCE57D730b0433F3) ...
+contract TokenCallbackHandler failed to submit : "NOTOK" : "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids" [object Object]

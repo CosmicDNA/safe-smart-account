@@ -1,0 +1,20 @@
+
+> @safe-global/safe-smart-account@1.5.0 deploy-all
+> hardhat deploy-contracts --network etc-mordor
+
+Nothing to compile
+No need to generate any newer typings.
+deploying "SimulateTxAccessor" (tx: 0xc360f2a9e261c0df801c31cc8cc3aad4a110d05a8196e7a8d2ee25268825c6d9)...: deployed at 0x07EfA797c55B5DdE3698d876b277aBb6B893654C with 237931 gas
+deploying "SafeProxyFactory" (tx: 0x0fc663d3893488e828a885d9ea05101e0ca8d65d15fecd339886ca5af4074117)...: deployed at 0x14F2982D601c9458F93bd70B218933A6f8165e7b with 770712 gas
+deploying "TokenCallbackHandler" (tx: 0xf190996c32dcb5fdfcca9f579e773d373a34d4f3d46e19a0ce90174c9fef5d4f)...: deployed at 0x54e86d004d71a8D2112ec75FaCE57D730b0433F3 with 585229 gas
+deploying "CompatibilityFallbackHandler" (tx: 0x89f82fb44cf102221890378ef0e9febdce5bd5658f8157d7caef7c2444fe3520)...: deployed at 0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4 with 1411837 gas
+deploying "ExtensibleFallbackHandler" (tx: 0x7b624a918c105a4827daeeb91160b9918f48d672c50f8bb117c38a86aaf9cfa0)...: deployed at 0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3 with 2566595 gas
+deploying "CreateCall" (tx: 0xae2dc637f649d9616c07afcaaadc1d7224a3aedf9cbf7325b7f7b1439d236bd9)...: deployed at 0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4 with 290470 gas
+deploying "MultiSend" (tx: 0x7a305ebe3e7356c339ade8210d8e322d27323540828e8ff64e4abee0e54a4f18)...: deployed at 0x218543288004CD07832472D464648173c77D7eB7 with 192464 gas
+deploying "MultiSendCallOnly" (tx: 0xad7061837d02b7093fbbe124a38b1f29f9eed3021be4f3d55d57c7f693c7382f)...: deployed at 0xA83c336B20401Af773B6219BA5027174338D1836 with 144558 gas
+deploying "SignMessageLib" (tx: 0x34f19290b93ba1e2f3e4e631ad6ec7933ad6c870351bbe66792e2044b76cfc7d)...: deployed at 0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa with 262417 gas
+deploying "SafeToL2Setup" (tx: 0x08a73f13dc81026431e929e85cfb9405604f4efa9ac1083dc8f09a914058cd68)...: deployed at 0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a with 230851 gas
+deploying "Safe" (tx: 0x287485fc747118ca2f5642d5b44798d80fe9fd900f0ba4d5f41d7e8fc818fdce)...: deployed at 0xFf51A5898e281Db6DfC7855790607438dF2ca44b with 4702401 gas
+deploying "SafeL2" (tx: 0xb09c376db156bd153239383c522b22b264e7d09e1d95b226f9db6283115951b0)...: deployed at 0xEdd160fEBBD92E350D4D398fb636302fccd67C7e with 4871409 gas
+deploying "SafeMigration" (tx: 0x43855af6efcdeda0680fb6b994a36a31a1a098d13f0a81f07154f104cb2956b3)...: deployed at 0x6439e7ABD8Bb915A5263094784C5CF561c4172AC with 512882 gas
+

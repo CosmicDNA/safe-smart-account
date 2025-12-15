@@ -1,0 +1,20 @@
+
+> @safe-global/safe-smart-account@1.5.0 deploy-all
+> hardhat deploy-contracts --network etc-mordor
+
+Nothing to compile
+No need to generate any newer typings.
+reusing "SimulateTxAccessor" at 0x07EfA797c55B5DdE3698d876b277aBb6B893654C
+reusing "SafeProxyFactory" at 0x14F2982D601c9458F93bd70B218933A6f8165e7b
+reusing "TokenCallbackHandler" at 0x54e86d004d71a8D2112ec75FaCE57D730b0433F3
+reusing "CompatibilityFallbackHandler" at 0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4
+reusing "ExtensibleFallbackHandler" at 0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3
+reusing "CreateCall" at 0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4
+reusing "MultiSend" at 0x218543288004CD07832472D464648173c77D7eB7
+reusing "MultiSendCallOnly" at 0xA83c336B20401Af773B6219BA5027174338D1836
+reusing "SignMessageLib" at 0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa
+reusing "SafeToL2Setup" at 0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a
+reusing "Safe" at 0xFf51A5898e281Db6DfC7855790607438dF2ca44b
+reusing "SafeL2" at 0xEdd160fEBBD92E350D4D398fb636302fccd67C7e
+reusing "SafeMigration" at 0x6439e7ABD8Bb915A5263094784C5CF561c4172AC
+
